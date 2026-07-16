@@ -48,6 +48,8 @@ class WebhookEventType
 
     public const BID_COUNTERED = 'bid.countered';
 
+    public const BID_RECEIVED = 'bid.received';
+
     public const TRADE_CREATED = 'trade.created';
 
     public const TRADE_SETTLED = 'trade.settled';
@@ -55,6 +57,14 @@ class WebhookEventType
     public const CASHBID_OFFER_RECEIVED = 'cashbid.offer_received';
 
     public const INVENTORY_MATCHED = 'inventory.matched';
+
+    public const ANALYSIS_REQUESTED = 'analysis.requested';
+
+    public const ANALYSIS_SAMPLE_RECEIVED = 'analysis.sample_received';
+
+    public const ANALYSIS_GRADED = 'analysis.graded';
+
+    public const ANALYSIS_PHOTO_ADDED = 'analysis.photo_added';
 
     /**
      * Gets allowable values of the enum
@@ -66,10 +76,15 @@ class WebhookEventType
             self::BID_ACCEPTED,
             self::BID_REJECTED,
             self::BID_COUNTERED,
+            self::BID_RECEIVED,
             self::TRADE_CREATED,
             self::TRADE_SETTLED,
             self::CASHBID_OFFER_RECEIVED,
-            self::INVENTORY_MATCHED
+            self::INVENTORY_MATCHED,
+            self::ANALYSIS_REQUESTED,
+            self::ANALYSIS_SAMPLE_RECEIVED,
+            self::ANALYSIS_GRADED,
+            self::ANALYSIS_PHOTO_ADDED
         ];
     }
 }
