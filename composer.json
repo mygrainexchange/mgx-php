@@ -1,6 +1,6 @@
 {
     "name": "mygrainexchange/mgx-php",
-    "version": "1.0.1",
+    "version": "1.0.0",
     "description": "Official PHP client for the MGX Enterprise API. Browse anonymized inventory, place bids, read your team's trades and bids, manage cash bids, subscribe to webhooks, and read market prices. Authenticate with OAuth2 (Login with MGX). Seller identity is never exposed until a trade is paid on both sides.",
     "keywords": [
         "mygrainexchange",

@@ -315,7 +315,7 @@ class PlaceBidBidsInner implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets grade
      *
-     * @param string $grade Grade name the bid applies to. Accepted values: `GET /grades`.
+     * @param string $grade grade
      *
      * @return self
      */

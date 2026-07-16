@@ -561,7 +561,7 @@ class PlaceListing implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets grade
      *
-     * @param string|null $grade Estimated grade name, e.g. \"No. 1\". Accepted values: `GET /grades`.
+     * @param string|null $grade Estimated grade name, e.g. 1CWRS.
      *
      * @return self
      */
